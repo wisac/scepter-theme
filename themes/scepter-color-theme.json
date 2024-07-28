@@ -421,8 +421,6 @@
             "keyword.other.template",
             "keyword.other.substitution",
             "meta.brace",
-            "meta.jsx",
-            "meta.embedded.expression",
             "meta.template.expression",
             "meta.tag.block.any.html",
             "string.unquoted.tag-string.nunjucks",
@@ -434,7 +432,6 @@
             "source.js-ignored-vscode",
             "meta.tag.metadata.style.end.html",
             "meta.embedded.block.html",
-            "text.html.derivative",
             "meta.tag.metadata.style.end.html",
             "source.css-ignored-vscode",
             // "punctuation.definition.tag.begin.html",
@@ -443,7 +440,7 @@
             // "text.html.derivative"
          ],
          "settings": {
-            "foreground": "#e6ebf9"
+            "foreground": "#dae1f3d8"
          }
       },
       {
@@ -528,7 +525,8 @@
             "meta.property-value.scss punctuation",
             "meta.property-list",
             "keyword.operator.type.annotation",
-            "punctuation"
+            "punctuation",
+            "entity.name.variable.parameter.cs"
          ],
          "settings": {
             "foreground": "#ffffff"
@@ -579,7 +577,8 @@
             "meta.property-name",
             "punctuation.definition.raw.markdown",
             "variable.graphql",
-            "variable.other.readwrite"
+            "variable.other.readwrite",
+            "entity.name.type.cs",
          ],
          "settings": {
             "foreground": "#5ccfe6"
@@ -1047,10 +1046,11 @@
          }
       },
       {
-         "name": "comment documentation jsdocs ",
+         "name": "comment documentation jsdocs and csharp ",
          "scope": [
             "storage.type.class.jsdoc",
-            "variable.other.jsdoc"
+            "variable.other.jsdoc",
+            "entity.name.tag.localname.cs"
          ],
          "settings": {
             "foreground": "#3c8c9aa8"
@@ -1061,6 +1061,29 @@
          "scope": "entity.name.type.instance.jsdoc",
          "settings": {
             "foreground": "#ebd06268"
+         }
+      }
+      , {
+         "name": "razor csharp",
+         "scope": ["text.aspnetcorerazor",],
+         "settings": {
+            "foreground": "#f8fbfcfa"
+         }
+      },
+      {
+         "name": "razor csharp code",
+         "scope": ["punctuation.curlybrace.open.cs",
+         "punctuation.curlybrace.close.cs", "keyword.control.razor.directive","keyword.control"],
+         "settings": {
+            "foreground": "#c3a6ff"
+         }
+      }
+
+      , {
+         "name": "razor csharp code",
+         "scope": ["meta.expression.implicit.cshtml","meta.expression.explicit.cshtml"],
+         "settings": {
+            "foreground": "#e06868ed"
          }
       }
    ]
