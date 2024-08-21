@@ -90,7 +90,7 @@
       // Side Bar
       "sideBar.background": "#171c28",
       "sideBar.foreground": "#a4b2d6",
-      // "sideBar.border": "#1d2433",
+      "sideBar.border": "#1d24339d",
       "sideBarTitle.foreground": "#ffcc66",
       "sideBarSectionHeader.background": "#1d2433",
       "sideBarSectionHeader.foreground": "#ffcc66",
@@ -140,7 +140,7 @@
       // Editor selection colors
       "editor.selectionBackground": "#2f3b54",
       "editor.selectionForeground": "#a2aabc",
-      "editor.inactiveSelectionBackground": "#8695b76d",
+      "editor.inactiveSelectionBackground": "#8695b742",
       "editor.selectionHighlightBackground": "#2f3b54",
       // "editor.selectionHighlightBorder": "#8695b755",
 
@@ -260,7 +260,7 @@
 
       // Panel colors
       "panel.background": "#171c28",
-      "panel.border": "#1d2433",
+      "panel.border": "#242a36af",
       "panel.dropBorder": "#2f3b54",
       "panelTitle.activeBorder": "#ffcc66",
       "panelTitle.activeForeground": "#d7dce2",
@@ -320,7 +320,7 @@
 
       // Integrated Terminal colors
       "terminal.background": "#171c28",
-      "terminal.border": "#171c28",
+      "terminal.border": "#1d2433af",
       "terminal.foreground": "#e6f1f9fb",
       "terminal.ansiBlack": "#2f3b54",
       "terminal.ansiBlue": "#5ccfe6",
@@ -395,14 +395,15 @@
          "scope": ["comment", "punctuation.definition.comment"],
          "settings": {
             "fontStyle": "italic",
-            "foreground": "#8695b799"
+            "foreground": "#8695b7a2"
          }
       },
       {
          "name": "Variables",
          "scope": ["variable", "string constant.other.placeholder", "source"],
          "settings": {
-            "foreground": "#e06868ed"
+            "foreground": "#e96c72"
+            // "foreground": "#e06868ed"
          }
       },
       {
@@ -505,11 +506,13 @@
          "name": "Tag",
          "scope": [
             "entity.name.tag",
+            "entity.name.function.python",
             "meta.tag.sgml",
             "markup.deleted.git_gutter",
             "support.variable.dom",
             "meta.import",
             "meta.export",
+            "entity.name.type.ts",
             "meta.export.default",
             "support.class.builtin",
             "support.class.component",
@@ -536,9 +539,12 @@
       },
       {
          "name": "Block Level Variables",
-         "scope": ["meta.block variable.other"],
+         "scope": ["meta.block variable.other", 
+         "entity.name.variable.local.cs"
+      ],
          "settings": {
-            "foreground": "#e06868ed"
+            "foreground": "#e96c72"
+            // "foreground": "#e06868ed"
          }
       },
       {
@@ -603,7 +609,11 @@
             "punctuation.definition.raw.markdown",
             "variable.graphql",
             "variable.other.readwrite",
-            "entity.name.type.cs"
+            "support.other.namespace.php",
+            "entity.name.type.cs",
+            "entity.name.type.namespace.php",
+            "meta.shebang.shell",
+            "punctuation.definition.comment.shebang.shell"
          ],
          "settings": {
             "foreground": "#5ccfe6"

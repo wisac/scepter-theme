@@ -366,10 +366,11 @@
          "scope": [
             "variable",
             "string constant.other.placeholder",
-            "source"
+            "source",
          ],
          "settings": {
-            "foreground": "#e06868ed"
+            // "foreground": "#e06868ed"
+            "foreground": "#e96c72"
          }
       },
       {
@@ -483,10 +484,16 @@
             "support.variable.dom",
             "meta.import",
             "meta.export",
+            "entity.name.type.ts",
             "meta.export.default",
             "support.class.builtin",
             "support.class.component",
-            "variable.other.object"
+            "variable.other.object",
+            "entity.name.type.namespace.php",
+            "support.other.namespace.php",
+            "meta.shebang.shell",
+            "punctuation.definition.comment.shebang.shell"
+            ,
          ],
          "settings": {
             "foreground": "#5ccfe6"
@@ -513,7 +520,8 @@
             "meta.block variable.other"
          ],
          "settings": {
-            "foreground": "#e06868ed"
+            // "foreground": "#e06868ed"
+            "foreground": "#e96c72"
          }
       },
       {
@@ -558,7 +566,7 @@
             "support.type",
             "support.other.namespace.use.php",
             "meta.use.php",
-            "support.other.namespace.php",
+            // "support.other.namespace.php",
             "markup.changed.git_gutter",
             "support.type.sys-types",
             "meta.object-literal.key"
