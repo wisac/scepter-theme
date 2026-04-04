@@ -286,7 +286,8 @@
       "pickerGroup.foreground": "#ffcc66",
       // Integrated Terminal colors
       "terminal.background": "#171c28",
-      "terminal.border": "#171c28",
+      "terminal.border": "#0f141f",
+      "terminalOverviewRuler.border": "#171c28",
       "terminal.foreground": "#fdfdfd",
       "terminal.ansiBlack": "#2f3b54",
       "terminal.ansiBlue": "#5ccfe6",

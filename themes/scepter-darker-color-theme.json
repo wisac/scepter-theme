@@ -320,7 +320,8 @@
 
       // Integrated Terminal colors
       "terminal.background": "#171c28",
-      "terminal.border": "#1d2433af",
+      "terminal.border": "#0e121baf",
+      "terminalOverviewRuler.border": "#171c28",
       "terminal.foreground": "#e6f1f9fb",
       "terminal.ansiBlack": "#2f3b54",
       "terminal.ansiBlue": "#5ccfe6",
