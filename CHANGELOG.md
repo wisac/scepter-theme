@@ -20,3 +20,9 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 - Update red token color to improve readability
 
+## [1.1.7] - 2026-04-04
+
+### Changed
+
+- Update terminal border color for better contrast in multiple terminals
+
